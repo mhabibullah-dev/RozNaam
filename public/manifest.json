@@ -1,0 +1,13 @@
+{
+  "name": "RozNaam",
+  "short_name": "RozNaam",
+  "description": "RozNaam — AI Voice & Paper Register Udhaar Ledger for Pakistani kiryana and retail merchants.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0F5132",
+  "background_color": "#F7F8F5",
+  "lang": "en-PK",
+  "categories": ["finance", "business", "productivity"]
+}

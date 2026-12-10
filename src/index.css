@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  /* Modern Bahi-Khata Color Tokens */
+  --color-emerald-brand: #0F5132;
+  --color-emerald-brand-hover: #0B3D26;
+  --color-sage-tint: #E8F5EE;
+  --color-paper: #F7F8F5;
+  --color-card: #FFFFFF;
+  --color-card-border: #E5E7EB;
+  --color-udhaar-crimson: #B91C1C;
+  --color-udhaar-tint: #FEF2F2;
+  --color-cash-green: #15803D;
+  --color-cash-tint: #F0FDF4;
+  --color-attention-amber: #B45309;
+  --color-attention-tint: #FFFBEB;
+  --color-ink-primary: #111827;
+  --color-ink-secondary: #6B7280;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Tabular PKR monetary alignment */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Mobile safe-area inset helpers */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.px-safe {
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Subtle custom scrollbars matching Warm Paper surface */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D1D5DB transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #D1D5DB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #9CA3AF;
+}

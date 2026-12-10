@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.dev.vars
+.wrangler/
+
+# Editor & OS files
+.DS_Store
+*.swp
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
