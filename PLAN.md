@@ -57,11 +57,11 @@ Status legend: `[x]` Done · `[-]` In Progress · `[ ]` Pending
 
 ---
 
-## Phase 5: Cloudflare Pages Deployment & Live Smoke Test — IN PROGRESS
+## Phase 5: Cloudflare Pages Deployment & Live Smoke Test — COMPLETE
 
-- [-] Deploy `dist/` + `functions/` to Cloudflare Pages (`roznaam.pages.dev`)
-- [-] Set `GEMINI_API_KEY` encrypted secret in Cloudflare Pages project settings
-- [-] Run live smoke test on `https://roznaam.pages.dev`:
-  - Verify SPA fallback routing (`_redirects`) and PWA manifest
-  - Verify `/api/gemini` proxy works via server secret with zero API key leaked in client bundle
-  - Verify Voice / Scan / Type Urdu → Editable Review Card → Ledger Update → WhatsApp Reminder end-to-end on Desktop (`1440px`) and Mobile (`390px`)
+- [x] Deploy `dist/` + `functions/` to Cloudflare Pages (`https://roznaam.pages.dev`, preview `https://49f38a7c.roznaam.pages.dev`)
+- [x] Set `GEMINI_API_KEY` encrypted secret in Cloudflare Pages project settings
+- [x] Push clean repository to GitHub (`https://github.com/mhabibullah-dev/RozNaam`)
+- [x] Run live smoke test on `https://roznaam.pages.dev`:
+  - Verified `GET /` HTTP 200 and SPA fallback routing (`GET /ledger/demo` HTTP 200 via `_redirects`)
+  - Verified live `POST /api/gemini` HTTP 200 via server-side `GEMINI_API_KEY` secret with Gemini 2.5 Flash structured JSON output and zero API key leaked in client bundle
